@@ -36,6 +36,18 @@
 			"Type": "RequiredResource"
 		},
 		{
+			"Path": "$(ProjectDir)/Plugins/RailPlugin/Binaries/Win64/UnrealEditor-RailPlugin.dll",
+			"Type": "DynamicLibrary"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/RailPlugin/Binaries/Win64/UnrealEditor-RailPlugin.pdb",
+			"Type": "SymbolFile"
+		},
+		{
+			"Path": "$(ProjectDir)/Plugins/RailPlugin/Binaries/Win64/UnrealEditor.modules",
+			"Type": "RequiredResource"
+		},
+		{
 			"Path": "$(EngineDir)/Binaries/Win64/AgentInterface.dll",
 			"Type": "DynamicLibrary"
 		},
@@ -8697,6 +8709,10 @@
 		}
 	],
 	"RuntimeDependencies": [
+		{
+			"Path": "$(ProjectDir)/Plugins/RailPlugin/RailPlugin.uplugin",
+			"Type": "UFS"
+		},
 		{
 			"Path": "$(ProjectDir)/RailTool.uproject",
 			"Type": "UFS"
@@ -33764,6 +33780,7 @@
 		"PropertyBindingUtils",
 		"ProxyLODPlugin",
 		"PythonScriptPlugin",
+		"RailPlugin",
 		"RenderDocPlugin",
 		"RenderGraphInsights",
 		"RenderTraceInsights",
